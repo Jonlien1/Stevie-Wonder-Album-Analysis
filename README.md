@@ -46,3 +46,5 @@ Project Components
 Interactive Excel dashboard (rankings + visualizations)
 Structured findings analysis
 Full GitHub README with methodology and extended insights 
+
+<img width="722" height="470" alt="Screen Shot 2026-04-20 at 6 09 45 PM" src="https://github.com/user-attachments/assets/4a229913-5674-4712-baff-b22fb14e83d0" />
