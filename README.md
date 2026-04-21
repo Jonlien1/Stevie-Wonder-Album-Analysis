@@ -47,4 +47,14 @@ Interactive Excel dashboard (rankings + visualizations)
 Structured findings analysis
 Full GitHub README with methodology and extended insights 
 
-<img width="722" height="470" alt="Screen Shot 2026-04-20 at 6 09 45 PM" src="https://github.com/user-attachments/assets/4a229913-5674-4712-baff-b22fb14e83d0" />
+## 📊 Dashboard
+
+This dashboard visualizes album rankings and key trends in Stevie Wonder’s discography.
+
+### 1. Album Rankings
+![Album Rankings] <img width="722" height="470" alt="Screen Shot 2026-04-20 at 6 09 45 PM" src="https://github.com/user-attachments/assets/4a229913-5674-4712-baff-b22fb14e83d0" />
+### 2. Trends Over Time
+![Trends]<img width="1225" height="419" alt="Screen Shot 2026-04-20 at 6 17 51 PM" src="https://github.com/user-attachments/assets/555f2a9f-4fe7-4ced-8b56-c4fbe9f8ed42" />
+### 3. Pillar Breakdown
+![Pillars] <img width="745" height="476" alt="Screen Shot 2026-04-20 at 6 18 49 PM" src="https://github.com/user-attachments/assets/b33c1fad-8c67-40ce-8afa-63b342038e94" />
+
