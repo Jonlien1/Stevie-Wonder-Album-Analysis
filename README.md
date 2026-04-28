@@ -1,12 +1,12 @@
 What Defines a Classic Album?
 A Data Analysis of Stevie Wonder’s Discography
 
-Objective
+Objective:
 Build a data-driven framework to evaluate album greatness
 Identify key factors behind Stevie Wonder’s most acclaimed work
 Compare analytical rankings vs personal preference
 
-🧱 Methodology
+🧱 Methodology:
 Developed a 3-pillar scoring model to evaluate each album:
 Artistry → emotional depth + lyrical strength
 Sophistication → musical complexity + experimentation
@@ -36,13 +36,13 @@ Balanced performance ↔ highest overall ranking
 The analysis revealed differences between emotional preference and structural evaluation.
  Example: Talking Book rose in ranking due to its balance and foundational role in Stevie Wonder’s peak era.
 
-Key Takeaway
+Key Takeaway:
 The greatest albums are not the most experimental or the most popular—they are the most complete, balancing artistic depth, musical sophistication, and cultural impact.
 
 🧩 Tools Used
 Microsoft Excel (data modeling, scoring, dashboard visualization)
 
-Project Components
+Project Components:
 Interactive Excel dashboard (rankings + visualizations)
 Structured findings analysis
 Full GitHub README with methodology and extended insights 
@@ -52,9 +52,12 @@ Full GitHub README with methodology and extended insights
 This dashboard visualizes album rankings and key trends in Stevie Wonder’s discography.
 
 ### 1. Album Rankings
-![Album Rankings] <img width="722" height="470" alt="Screen Shot 2026-04-20 at 6 09 45 PM" src="https://github.com/user-attachments/assets/4a229913-5674-4712-baff-b22fb14e83d0" />
-### 2. Trends Over Time
-![Trends]<img width="1225" height="419" alt="Screen Shot 2026-04-20 at 6 17 51 PM" src="https://github.com/user-attachments/assets/555f2a9f-4fe7-4ced-8b56-c4fbe9f8ed42" />
-### 3. Pillar Breakdown
-![Pillars] <img width="745" height="476" alt="Screen Shot 2026-04-20 at 6 18 49 PM" src="https://github.com/user-attachments/assets/b33c1fad-8c67-40ce-8afa-63b342038e94" />
+![Albums Rankings] <img width="664" height="410" alt="Greatest Albums" src="https://github.com/user-attachments/assets/c66c9987-8c53-4015-91aa-0068ca413051" />
 
+### 2. Trends Over Time
+![Trends]<img width="600" height="377" alt="Musical Complexity" src="https://github.com/user-attachments/assets/61536ef7-6d80-42c0-8118-bfb22a31d14d" /> <img width="604" height="376" alt="Innovative" src="https://github.com/user-attachments/assets/89d8e819-81af-4809-9b7e-78e011c4ab7d" />
+
+### 3. Pillar Breakdown
+![Pillars] <img width="782" height="486" alt="Pillars" src="https://github.com/user-attachments/assets/619bdc66-9d28-425e-b96c-0248d54607a8" />
+
+The greatest albums are not the most experimental or the most popular—they are the most complete, balancing artistic depth, musical sophistication, and cultural impact.
